@@ -1,0 +1,19 @@
+img {
+  width: 100%;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.product-card {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+
+  padding: 10px;
+  border: dotted;
+}
